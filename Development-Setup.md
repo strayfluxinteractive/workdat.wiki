@@ -26,33 +26,29 @@ Download: [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org
 2. Navigate to the source directory in a terminal
 3. Open the virtualbox manager and leave it open in the background
 Run the 'vagrant up' command to create
-```
-vagrant up
-```
+
+``vagrant up``
+
 Use 'vagrant ssh' to automatically ssh into the new box and get a shell
-```
-vagrant ssh
-```
+
+``vagrant ssh``
+
 Change directory to /vagrant and this will be the source for the project
-```
-cd /vagrant
-```
+
+``cd /vagrant``
 
 ### Rails setup ###
 
 Install the gems (dependencies)
-```
-bundle install
-```
+
+``bundle install``
 
 Setup the database
-```
-rake db:migrate
-```
+
+``rake db:migrate``
 
 Start the server
-```
-rails server
-```
+
+``rails server -b 0.0.0.0``
 
 Access website from [http://localhost:3100](http://localhost:3100)
