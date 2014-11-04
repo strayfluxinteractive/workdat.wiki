@@ -16,4 +16,6 @@ User Facing:
 
 * [Routines](Routines)
 
+* --- [Routine Creator](Routine Creator)
+
 * [Calendar](Calendar)
