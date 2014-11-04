@@ -2,18 +2,18 @@ These are the individual pages we will have.
 
 Public Facing:
 =
-* Homepage
+* [Homepage](Homepage)
 
-* Google Log-In
+* [Google Log-In](Google Log-In)
 
-* Contacts
+* [Contacts](Contacts)
 
-* About
+* [About](About)
 
 User Facing:
 =
-* Profile
+* [Profile](Profile)
 
-* Routines
+* [Routines](Routines)
 
-* Calendar
+* [Calendar](Calendar)
