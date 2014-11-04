@@ -1,1 +1,19 @@
-This will contain the documentation on each page.
+These are the individual pages we will have.
+
+Public Facing:
+=
+* Homepage
+
+* Google Log-In
+
+* Contacts
+
+* About
+
+User Facing:
+=
+* Profile
+
+* Routines
+
+* Calendar
