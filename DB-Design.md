@@ -11,12 +11,13 @@ This holds all the known exercises
 
 Exercise document:
 
+```json
 {
   "createdBy" : "user",
   "name" : "exerciseName",
   "type" : "time/set"
 }
-
+```
 
 ## Routines
 This holds groups of user defined workout routines 
