@@ -9,6 +9,15 @@ This is the workout log structure for user
 ## Exercises
 This holds all the known exercises
 
+Exercise document:
+
+{
+  "createdBy" : "user",
+  "name" : "exerciseName",
+  "type" : "time/set"
+}
+
+
 ## Routines
 This holds groups of user defined workout routines 
 
