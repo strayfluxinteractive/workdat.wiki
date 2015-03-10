@@ -10,7 +10,6 @@ This is the workout log structure for user
 This holds all the known exercises
 
 Exercise document:
-
 ```json
 {
   "createdBy" : "user",
@@ -20,7 +19,26 @@ Exercise document:
 ```
 
 ## Routines
-This holds groups of user defined workout routines 
+This holds groups of user defined workout routines
+
+```json
+{
+  "createdBy" : "user",
+  "name" : "routineName",
+  "description" : "description",
+  "exercises" : 
+  [
+    {
+      "repetitions": "1",
+      "exerciseid" : "id"
+    },
+    {
+      "repetitions": "5",
+      "exerciseid" : "id"
+    }
+  ]
+}
+```
 
 ## Schedules
 This holds user defined schedules for their workouts
