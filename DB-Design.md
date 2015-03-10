@@ -1,0 +1,16 @@
+# Collections
+
+## Accounts 
+- handled by meteor, just add a reference of the user id when creating 'owned' objects
+
+## Log
+This is the workout log structure for user
+
+## Exercises
+This holds all the known exercises
+
+## Routines
+This holds groups of user defined workout routines 
+
+## Schedules
+This holds user defined schedules for their workouts
