@@ -30,10 +30,12 @@ This holds groups of user defined workout routines
   [
     {
       "repetitions": "1",
+      "sets": "1",
       "exerciseid" : "id"
     },
     {
       "repetitions": "5",
+      "sets": "1",
       "exerciseid" : "id"
     }
   ]
